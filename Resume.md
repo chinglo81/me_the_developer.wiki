@@ -17,7 +17,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 AREA OF EXPERTISE:
 
 Application Development Using ASP.NET C#
-JavaScript , Ajax, Angular JS
+JavaScript , Ajax
 HTML, CSS, XML, XSTL
 Oracle Database Management
 Microsoft SQL Database Management
@@ -114,5 +114,5 @@ Responsibilities:
 Organize and develop web application processes to improve current systems and develop new systems based on the need of the company.
 Provide technical documentation for applications.
 Provide a Project Plan document using Microsoft Project to identify milestones. 
-Execute deliverables accordingly to deadline. 
+Execute deliverable accordingly to deadline. 
 Build dynamic ASP.NET web application using C#, JavaScript, HTML, XML, CSS, and ADO.NET to access SQL 2005 Database.

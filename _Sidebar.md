@@ -1,3 +1,3 @@
-Hi
+<a>Home</a>
 <br>
-dude
+<a href="https://github.com/chinglo81/me_the_developer/wiki/Resume">Resume</a>

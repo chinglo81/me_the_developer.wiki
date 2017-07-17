@@ -26,7 +26,7 @@ SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Repo
 ## PROFESSIONAL EXPERIENCE:
 
 ## Synesis, Inc, Salida, CA, May 2015 - May 2016
-Position: Sr. Developer
+**Position:** Sr. Developer
 
 Primary Job Description:
 	Technical lead/programmer for the planning, coordinating, testing, implementing, integrating, and documenting ETL processes to consolidate agencies criminal data to be shared across multiple law enforcement agencies.
@@ -44,7 +44,7 @@ Responsibilities:
 
 
 ## E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
-Position: Sr. Programmer Analyst
+**Position:** Sr. Programmer Analyst
 
 Primary Job Description:
 Responsible for the coordination of software development activities including the planning, designing, coding, mentoring, testing, implementing, integrating, deploying, and supporting of software development projects.
@@ -69,7 +69,7 @@ Responsibilities:
 - Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide multiple solution alternatives.
 
 ## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
-Position: Programmer / Analyst
+**Position:** Programmer / Analyst
 	
 Primary Job Description:
 Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects.
@@ -103,7 +103,7 @@ One reason that I came to trust Ching with critical assignments is that I knew t
 	Rex Nixon – Software Development Manager
 
 ## Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
-Position: Application Programmer Analyst
+**Position:** Application Programmer Analyst
 	
 Primary Job Description: 
 Responsible for the coordination of all software development activities including the design, coding, testing, implementation, integration and support of all software development projects.

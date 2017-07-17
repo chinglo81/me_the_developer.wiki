@@ -18,7 +18,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * JavaScript and Ajax
 * HTML, CSS, XML, XSTL, Bootstrap
 * Oracle Database Management
-* Microsoft SQL Database Management
+* Microsoft SQL Database Management (Stored Procedures, Views, Tables, Functions, T-SQL, Indexes, SSIS Packages, Jobs etc..)
 * Microsoft SharePoint
 * Training / Mentoring
 * SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools

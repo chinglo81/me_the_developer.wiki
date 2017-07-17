@@ -22,6 +22,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * Microsoft SharePoint
 * Training / Mentoring
 * SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
+* Project Management
 
 ## PROFESSIONAL EXPERIENCE:
 

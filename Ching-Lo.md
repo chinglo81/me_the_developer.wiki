@@ -14,14 +14,14 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 
 ## AREA OF EXPERTISE:
 
-Application Development Using ASP.NET C#
-JavaScript, Ajax
-HTML, CSS, XML, XSTL, Bootstrap
-Oracle Database Management
-Microsoft SQL Database Management
-Microsoft SharePoint
-Training / Mentoring
-SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
+* Application Development Using ASP.NET C#
+* JavaScript and Ajax
+* HTML, CSS, XML, XSTL, Bootstrap
+* Oracle Database Management
+* Microsoft SQL Database Management
+* Microsoft SharePoint
+* Training / Mentoring
+* SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
 
 ## PROFESSIONAL EXPERIENCE:
 

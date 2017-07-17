@@ -26,13 +26,13 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 
 ## PROFESSIONAL EXPERIENCE:
 
-## Modesto City Schools, Modesto, CA, May 2016 – Present
+### Modesto City Schools, Modesto, CA, May 2016 – Present
 **Position:** Programmer / Analyst
 
 **Responsibilities:**
 
 
-## Synesis, Inc, Salida, CA, May 2015 - May 2016
+### Synesis, Inc, Salida, CA, May 2015 - May 2016
 **Position:** Sr. Developer
 
 **Responsibilities:**
@@ -45,7 +45,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * Provide issue/resolution documentation to track progress and accountability through JIRA.
 
 
-## E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
+### E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
 **Position:** Sr. Programmer Analyst
 
 **Responsibilities:**
@@ -67,7 +67,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * Conduct code review with other developers to ensure best practices, standard coding and code re-use.
 * Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide multiple solution alternatives.
 
-## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
+### Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
 **Position:** Programmer / Analyst
 
 **Responsibilities:**
@@ -85,7 +85,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * Responsible for the provisioning of District web and intranet sites using SharePoint
 * Provide training for user to maintain SharePoint sites.
 
-## Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
+### Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
 **Position:** Application Programmer Analyst
 
 **Responsibilities:**
@@ -94,7 +94,7 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * Provide a Project Plan document using Microsoft Project to identify milestones. 
 * Execute deliverable accordingly to deadline. 
 
-# Evaluation Excerpt
+## Evaluation Excerpt
 **Sally Chapman – Supervisor at Modesto City Schools**
 
 Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him

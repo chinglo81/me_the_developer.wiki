@@ -84,18 +84,6 @@ SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Repo
 * Responsible for the provisioning of District web and intranet sites using SharePoint
 * Provide training for user to maintain SharePoint sites.
 
-### Evaluation Excerpt
-**Sally Chapman – Supervisor**
-
-Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him
-
-**Rex Nixon – Software Development Manager**
-
-Ching is a very dedicated and extremely productive worker.  When faced with a high priority task and a short deadline, I always knew I could count on Ching to get it done.
-
-One reason that I came to trust Ching with critical assignments is that I knew that if he had any question or uncertainty about what needed to be done, he would ask.  So much productivity and customer goodwill is lost when a programmer just steamrolls ahead with a project making assumptions and ignoring the red flags that are a natural part of the software development process.  A programmer needs to continuously seek clarification from key players involved in the project and this is something that Ching has always done naturally.
-
-
 ## Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
 **Position:** Application Programmer Analyst
 
@@ -104,3 +92,14 @@ One reason that I came to trust Ching with critical assignments is that I knew t
 * Provide technical documentation for applications.
 * Provide a Project Plan document using Microsoft Project to identify milestones. 
 * Execute deliverable accordingly to deadline. 
+
+### Evaluation Excerpt
+**Sally Chapman – Supervisor at Modesto City Schools**
+
+Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him
+
+**Rex Nixon – Software Development Manager at Modesto City Schools**
+
+Ching is a very dedicated and extremely productive worker.  When faced with a high priority task and a short deadline, I always knew I could count on Ching to get it done.
+
+One reason that I came to trust Ching with critical assignments is that I knew that if he had any question or uncertainty about what needed to be done, he would ask.  So much productivity and customer goodwill is lost when a programmer just steamrolls ahead with a project making assumptions and ignoring the red flags that are a natural part of the software development process.  A programmer needs to continuously seek clarification from key players involved in the project and this is something that Ching has always done naturally.

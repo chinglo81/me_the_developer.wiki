@@ -32,15 +32,13 @@ Primary Job Description:
 	Technical lead/programmer for the planning, coordinating, testing, implementing, integrating, and documenting ETL processes to consolidate agencies criminal data to be shared across multiple law enforcement agencies.
 
 Responsibilities:
-- Setup technical meeting with client to gather technical documentation and align on project plan and provide weekly updates.
+- * Setup technical meeting with client to gather technical documentation and align on project plan and provide weekly updates.
 - Evaluate and assess client’s data and provide estimates on completion.
 - Daily stand up meetings with team to provide updates on current task, completed task, and roadblocks.
 - Configure application settings for custom built ETL process.
 - Develop testing scripts to improve validation process and increase efficiency by 25%. 
 - Research and recommend ETL tools to improve current process.
 - Provide issue/resolution documentation to track progress and accountability through JIRA.
-
-
 
 
 ## E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
@@ -72,13 +70,10 @@ Responsibilities:
 **Position:** Programmer / Analyst
 	
 Primary Job Description:
-Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects.
-Responsible for the provisioning of all District web and intranet sites.
+Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects. Responsible for the provisioning of all District web and intranet sites.
 
 Responsibilities:
-Code and test software applications and components based on provided specifications and in accordance with department standards. 
-Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
-Work in conjunction with other team members to deliver end-user applications. 
+- Code and test software applications and components based on provided specifications in accordance with department standards.- Work in conjunction with other team members to deliver end-user applications. 
 Provide unit-testing and debugging of software applications. 
 Provide documentation for software applications. 
 Troubleshoot and resolve issues as assigned in call logging and defect tracking systems. 

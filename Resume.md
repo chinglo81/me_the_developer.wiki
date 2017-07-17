@@ -25,7 +25,7 @@ SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Repo
 
 ## PROFESSIONAL EXPERIENCE:
 
-## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
+## Modesto City Schools, Modesto, CA, May 2016 – Present
 **Position:** Programmer / Analyst
 
 **Responsibilities:**

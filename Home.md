@@ -1,1 +1,1 @@
-<h1>Ching is the GOAT</h1>
+Ching is Awesome Dude!

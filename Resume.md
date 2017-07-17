@@ -6,7 +6,7 @@ Lo.ching@yahoo.com
 CHING LO
 
 
-SUMMARY OF QUALIFICATION: 
+## SUMMARY OF QUALIFICATION: 
 
 Ching is a talented and highly motivated software developer with over 11 years of experience developing and maintaining a wide variety of systems for a large international corporation and public domain. He has a proven track record to tackle challenging projects and provide effective solutions. His specialties are working with business experts, designing technical and non-technical solutions to meet the needs of the business, crafting and implementing development processes, and leading teams to deliver software. He has an authentic passion for software development and a strong team mentality. He enjoys mentoring and wants to see his teammate succeed. He continues to learn different programming technologies and is always looking for ways to learn new ideas to improve.
 

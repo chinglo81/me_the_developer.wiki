@@ -25,13 +25,16 @@ SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Repo
 
 ## PROFESSIONAL EXPERIENCE:
 
+## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
+**Position:** Programmer / Analyst
+
+**Responsibilities:**
+
+
 ## Synesis, Inc, Salida, CA, May 2015 - May 2016
 **Position:** Sr. Developer
 
-Primary Job Description:
-	Technical lead/programmer for the planning, coordinating, testing, implementing, integrating, and documenting ETL processes to consolidate agencies criminal data to be shared across multiple law enforcement agencies.
-
-Responsibilities:
+**Responsibilities:**
 * Setup technical meeting with client to gather technical documentation and align on project plan and provide weekly updates.
 * Evaluate and assess client’s data and provide estimates on completion.
 * Daily stand up meetings with team to provide updates on current task, completed task, and roadblocks.
@@ -44,10 +47,7 @@ Responsibilities:
 ## E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
 **Position:** Sr. Programmer Analyst
 
-Primary Job Description:
-Responsible for the coordination of software development activities including the planning, designing, coding, mentoring, testing, implementing, integrating, deploying, and supporting of software development projects.
-
-Responsibilities:
+**Responsibilities:**
 * Collaborate with business to gather requirements for the new Grape Management System to replace a legacy system by using screen mock ups and workflow diagrams.
 * Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
 * Coordinate software development activities including the assignment of programmers to project related tasks.
@@ -68,11 +68,8 @@ Responsibilities:
 
 ## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
 **Position:** Programmer / Analyst
-	
-Primary Job Description:
-Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects. Responsible for the provisioning of all District web and intranet sites.
 
-Responsibilities:
+**Responsibilities:**
 * Code and test software applications and components based on provided specifications in accordance with department standards.
 * Work in conjunction with other team members to deliver end-user applications. 
 * Provide unit-testing and debugging of software applications.
@@ -101,9 +98,6 @@ One reason that I came to trust Ching with critical assignments is that I knew t
 
 ## Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
 **Position:** Application Programmer Analyst
-	
-**Primary Job Description:** 
-Responsible for the coordination of all software development activities including the design, coding, testing, implementation, integration and support of all software development projects.
 
 **Responsibilities:**
 * Organize and develop web application processes to improve current systems and develop new systems based on the need of the company.

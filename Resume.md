@@ -10,11 +10,11 @@ CHING LO
 
 Ching is a talented and highly motivated software developer with over 11 years of experience developing and maintaining a wide variety of systems for a large international corporation and public domain. He has a proven track record to tackle challenging projects and provide effective solutions. His specialties are working with business experts, designing technical and non-technical solutions to meet the needs of the business, crafting and implementing development processes, and leading teams to deliver software. He has an authentic passion for software development and a strong team mentality. He enjoys mentoring and wants to see his teammate succeed. He continues to learn different programming technologies and is always looking for ways to learn new ideas to improve.
 
-EDUCATION:
+## EDUCATION:
 
 San Jose State University: B.S., Management Information Systems, 12/2005 
 
-AREA OF EXPERTISE:
+## AREA OF EXPERTISE:
 
 Application Development Using ASP.NET C#
 JavaScript , Ajax
@@ -25,9 +25,9 @@ Microsoft SharePoint
 Training / Mentoring
 SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
 
-PROFESSIONAL EXPERIENCE:
+## PROFESSIONAL EXPERIENCE:
 
-Synesis, Inc, Salida, CA, May 2015 - May 2016
+## Synesis, Inc, Salida, CA, May 2015 - May 2016
 Position: Sr. Developer
 
 Primary Job Description:
@@ -45,7 +45,7 @@ Responsibilities:
 
 
 
-E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
+## E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015 
 Position: Sr. Programmer Analyst
 
 Primary Job Description:
@@ -70,8 +70,8 @@ Responsibilities:
 - Conduct code review with other developers to ensure best practices, standard coding and code re-use.
 - Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide multiple solution alternatives.
 
-Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
-Programmer / Analyst
+## Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
+Position: Programmer / Analyst
 	
 Primary Job Description:
 Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects.
@@ -104,8 +104,8 @@ One reason that I came to trust Ching with critical assignments is that I knew t
 
 	Rex Nixon – Software Development Manager
 
-Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
-Application Programmer Analyst
+## Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
+Position: Application Programmer Analyst
 	
 Primary Job Description: 
 Responsible for the coordination of all software development activities including the design, coding, testing, implementation, integration and support of all software development projects.

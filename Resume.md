@@ -93,7 +93,7 @@ SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Repo
 * Provide a Project Plan document using Microsoft Project to identify milestones. 
 * Execute deliverable accordingly to deadline. 
 
-### Evaluation Excerpt
+# Evaluation Excerpt
 **Sally Chapman – Supervisor at Modesto City Schools**
 
 Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him

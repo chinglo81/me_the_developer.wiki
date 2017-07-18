@@ -36,8 +36,8 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 **Position:** Sr. Developer
 
 **Responsibilities:**
-* Setup technical meeting with client to gather technical documentation and align on project plan and provide weekly updates.
-* Evaluate and assess client’s data and provide estimates on completion.
+* Setup weekly technical meeting with client to gather technical documentation and align on project plan and provide updates.
+* Evaluate, analyze and inspect data from multiple agencies and provide estimates on completion.
 * Daily stand up meetings with team to provide updates on current task, completed task, and roadblocks.
 * Configure application settings for custom built ETL process.
 * Develop testing scripts to improve validation process and increase efficiency by 25%. 

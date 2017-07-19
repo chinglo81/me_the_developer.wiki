@@ -30,6 +30,10 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 **Position:** Programmer / Analyst
 
 **Responsibilities:**
+* Created new application to manage computer inventory system for student and staff.
+* Creating workflow and ERD Diagram to align with business before development.
+* Setup multiple meetings to discuss requirements and align on process.
+* Develop application using ASP.NET C# with MS SQL.
 
 
 ### Synesis, Inc, Salida, CA, May 2015 - May 2016

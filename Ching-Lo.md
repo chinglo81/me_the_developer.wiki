@@ -36,12 +36,13 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 **Position:** Sr. Developer
 
 **Responsibilities:**
-* Setup weekly technical meeting with client to gather technical documentation and align on project plan and provide updates.
+* Technical lead on ETL processes to consolidate data from multiple agency to enable data sharing.
+* Setup weekly meetings with client and managerial staff to gather requirements, align on project plan and provide updates.
+* Daily stand up meetings with team to discuss task in progress, completed task, and roadblocks.
 * Evaluate, analyze and inspect data from multiple agencies and provide estimates on completion.
-* Daily stand up meetings with team to provide updates on current task, completed task, and roadblocks.
-* Configure application settings for custom built ETL process.
+* Configure application settings for custom built ETL process for each agency.
 * Develop testing scripts to improve validation process and increase efficiency by 25%. 
-* Research and recommend ETL tools to improve current process.
+* Research and recommend ETL tools to improve current processes.
 * Provide issue/resolution documentation to track progress and accountability through JIRA.
 
 

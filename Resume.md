@@ -4,7 +4,7 @@ Atwater, CA 95301
 Lo.ching@yahoo.com
 (209) 769-6602
 
-SUMMARY OF QUALIFICATION: 
+**SUMMARY OF QUALIFICATION: **
 
 ***
 
@@ -12,13 +12,13 @@ Ching is a talented and highly motivated software developer with over 11 years o
 
 ***
 
-EDUCATION:
+**EDUCATION:**
 
 San Jose State University: B.S., Management Information Systems, 12/2005 
 
 ***
 
-AREA OF EXPERTISE:
+**AREA OF EXPERTISE:**
 
 * Application Development Using ASP.NET C#
 * JavaScript, Ajax, Angular JS
@@ -36,16 +36,16 @@ AREA OF EXPERTISE:
 * SSIS Packages 
 * UC4 Automated Jobs
 ________________________________________
-PROFESSIONAL EXPERIENCE:
+**PROFESSIONAL EXPERIENCE:**
 
 Modesto City Schools, Modesto, CA, May 2016 – Present
 Programmer / Analyst – (Started at Max Step of 5)
 	
-Primary Job Description:
+_Primary Job Description:_
 Program, code, test and maintain assigned computer systems and software applications; review and analyze district data needs; modify existing systems and programs as necessary; design, develop and implement new system applications as appropriate; integrate and transform data from multiple disparate sources; develop end-user reports and export data for State, federal and other reporting requirements.
 
 
-Responsibilities:
+_Responsibilities:_
 * Maintain, manage and oversee mission critical applications to ensure maximum availability and minimize downtime of computer systems and programs.
 * Analyze requirements; develop design specifications, code and test software applications and components in accordance with department standards.
 * Gather, transform and export data form State, Federal and other reporting requirements; maintain, enhance and provide support for growing library of multiple reports; communicate with data owners and data stewards to ensure data quality.
@@ -61,7 +61,7 @@ Responsibilities:
 * Communicate with personnel and outside agencies to exchange information, coordinate activities and resolve issues or concerns; collaborate with other Information Technology team members in the development of test plans and to deliver end-user applications.
 * Prepare and maintain a variety of records and reports related to assigned activities including documentation for software applications to aid in maintenance and code reuse.
 
-Evaluation Excerpt
+_Evaluation Excerpt_
 “Ching has great level of knowledge in .Net environment and about our existing processes. He is keen to share his knowledge with other staff members and has no hesitation to go the extra mile to help others when they have problems.
 
 He is an active participant in our weekly presentations and shares his knowledge about existing systems and processes. He is also a great team player.
@@ -70,7 +70,9 @@ Ching did a great job in designing the Computer Asset Inventory & Replacement Sy
 
 Ching is a great asset to our district and especially to our department. His knowledge and skill are greatly appreciated and make him a valuable source of information for the entire team.” – Amir Kioumars – Software Development Manager
 
-________________________________________
+
+***
+
 
 Synesis, Inc, Salida, CA, May 2015 – April 2016
 	Sr. Developer
@@ -78,7 +80,7 @@ Synesis, Inc, Salida, CA, May 2015 – April 2016
 Primary Job Description:
 	Technical lead for the planning, coordination, testing, implementing, integrating and documenting ETL processes to consolidate agencies criminal data to share across multiple law enforcement agencies.
 
-Responsibilities:
+_Responsibilities:_
 * Setup technical meeting with client to gather technical documentation and align on project plan.
 * Evaluate and assess client’s data and provide estimates.
 * Develop project plan and align on milestones and dates.
@@ -88,18 +90,17 @@ Responsibilities:
 * Provide issue/resolution documentation to track progress and give weekly updates.
 * Develop customize views for client’s data with little or no help from client’s data expertise. I had to rely on my own database knowledge, analyzing existing data structure and data and determine how all the data are related.
 
-________________________________________
 
-
+***
 
 
 E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015
 Sr. Programmer Analyst – (Started as Mid-Level Programmer promoted to SR)
 
-Primary Job Description:
+_Primary Job Description:_
 Responsible for the coordination of software development activities including the planning, designing, coding, mentoring, testing, implementing, integrating, deploying, and supporting of software development projects.
 
-Responsibilities:
+_Responsibilities:_
 * Collaborate with business to gather requirements 
 * Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
 * Coordinate software development activities including the assignment of programmers to project related tasks.
@@ -117,18 +118,21 @@ Responsibilities:
 * Conduct code review with other developers to ensure best practices and standard coding.
 * Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide resolution alternatives.
 
-Evaluation Excerpt
+_**Evaluation Excerpt**_
 “Ching has done a great job of jumping into the mix anywhere that help is needed. He has worked to build and support a variety of customer needs. From learning about UC4 and scheduling jobs, to interface work, becoming more familiar with Growers and GradeStar, and coding a signification amount of GMS. His work throughout the roll-out of new functionality, to general support of harvest has been outstanding. Ching is quick to partner with anyone, and gives it his all to meet the desired and overall goals. “– Debra A Storm – SR Manager, Applications Programming
 
-________________________________________
+
+***
+
+
 Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
 Programmer / Analyst – (Started at Step 1 and left at Max Step of 5)
 	
-Primary Job Description:
+_Primary Job Description:_
 Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects.
 Responsible for the provisioning of all District web and intranet sites.
 
-Responsibilities:
+_Responsibilities:_
 * Code and test software applications and components based on provided specifications and in accordance with department standards. 
 * Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
 * Work in conjunction with other team members to deliver end-user applications. 

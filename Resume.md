@@ -1,5 +1,5 @@
 ## CHING LO
-2946 Station Avenue
+2946 Station Avenue`<br/>`
 Atwater, CA 95301
 Lo.ching@yahoo.com
 (209) 769-6602

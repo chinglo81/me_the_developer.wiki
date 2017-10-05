@@ -8,13 +8,9 @@ Lo.ching@yahoo.com
 
 Ching is a talented and highly motivated software developer with over 11 years of experience developing and maintaining a wide variety of systems for a large international corporation and public domain. He has a proven track record to tackle challenging projects and provide effective solutions. His specialties are working with business experts, crafting and implementing development processes, designing technical and non-technical solutions to meet the needs of the business, and leading teams to deliver software. He has an authentic passion for software development and a strong team mentality. He enjoys mentoring and wants to see his teammate succeed. He continues to learn different programming technologies and is always looking for ways to learn new ideas to improve.
 
-***
-
 ## EDUCATION:
 
 San Jose State University: B.S., Management Information Systems, 12/2005 
-
-***
 
 ## AREA OF EXPERTISE:
 
@@ -33,17 +29,17 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 * SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
 * SSIS Packages 
 * UC4 Automated Jobs
-________________________________________
-**PROFESSIONAL EXPERIENCE:**
 
-Modesto City Schools, Modesto, CA, May 2016 – Present
-Programmer / Analyst – (Started at Max Step of 5)
+## PROFESSIONAL EXPERIENCE:
+
+**Modesto City Schools, Modesto, CA, May 2016 – Present**
+**Programmer / Analyst – (Started at Max Step of 5)**
 	
-_Primary Job Description:_
+**_Primary Job Description:_**
 Program, code, test and maintain assigned computer systems and software applications; review and analyze district data needs; modify existing systems and programs as necessary; design, develop and implement new system applications as appropriate; integrate and transform data from multiple disparate sources; develop end-user reports and export data for State, federal and other reporting requirements.
 
 
-_Responsibilities:_
+**_Responsibilities:_**
 * Maintain, manage and oversee mission critical applications to ensure maximum availability and minimize downtime of computer systems and programs.
 * Analyze requirements; develop design specifications, code and test software applications and components in accordance with department standards.
 * Gather, transform and export data form State, Federal and other reporting requirements; maintain, enhance and provide support for growing library of multiple reports; communicate with data owners and data stewards to ensure data quality.
@@ -59,7 +55,7 @@ _Responsibilities:_
 * Communicate with personnel and outside agencies to exchange information, coordinate activities and resolve issues or concerns; collaborate with other Information Technology team members in the development of test plans and to deliver end-user applications.
 * Prepare and maintain a variety of records and reports related to assigned activities including documentation for software applications to aid in maintenance and code reuse.
 
-_Evaluation Excerpt_
+**_Evaluation Excerpt_**
 “Ching has great level of knowledge in .Net environment and about our existing processes. He is keen to share his knowledge with other staff members and has no hesitation to go the extra mile to help others when they have problems.
 
 He is an active participant in our weekly presentations and shares his knowledge about existing systems and processes. He is also a great team player.
@@ -68,9 +64,7 @@ Ching did a great job in designing the Computer Asset Inventory & Replacement Sy
 
 Ching is a great asset to our district and especially to our department. His knowledge and skill are greatly appreciated and make him a valuable source of information for the entire team.” – Amir Kioumars – Software Development Manager
 
-
 ***
-
 
 Synesis, Inc, Salida, CA, May 2015 – April 2016
 	Sr. Developer

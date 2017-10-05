@@ -4,7 +4,7 @@ Atwater, CA 95301
 Lo.ching@yahoo.com
 (209) 769-6602
 
-# SUMMARY OF QUALIFICATION:
+## SUMMARY OF QUALIFICATION:
 
 ***
 

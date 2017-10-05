@@ -6,19 +6,17 @@ Lo.ching@yahoo.com
 
 ## SUMMARY OF QUALIFICATION:
 
-***
-
 Ching is a talented and highly motivated software developer with over 11 years of experience developing and maintaining a wide variety of systems for a large international corporation and public domain. He has a proven track record to tackle challenging projects and provide effective solutions. His specialties are working with business experts, crafting and implementing development processes, designing technical and non-technical solutions to meet the needs of the business, and leading teams to deliver software. He has an authentic passion for software development and a strong team mentality. He enjoys mentoring and wants to see his teammate succeed. He continues to learn different programming technologies and is always looking for ways to learn new ideas to improve.
 
 ***
 
-**EDUCATION:**
+## EDUCATION:
 
 San Jose State University: B.S., Management Information Systems, 12/2005 
 
 ***
 
-**AREA OF EXPERTISE:**
+## AREA OF EXPERTISE:
 
 * Application Development Using ASP.NET C#
 * JavaScript, Ajax, Angular JS

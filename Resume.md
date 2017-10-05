@@ -33,8 +33,8 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 
 ## PROFESSIONAL EXPERIENCE:
 
-**Modesto City Schools, Modesto, CA, May 2016 – Present**
-**Programmer / Analyst – (Started at Max Step of 5)**
+### **Modesto City Schools, Modesto, CA, May 2016 – Present**
+**Position: Programmer / Analyst – (Started at Max Step of 5)**
 	
 **_Primary Job Description:_**
 Program, code, test and maintain assigned computer systems and software applications; review and analyze district data needs; modify existing systems and programs as necessary; design, develop and implement new system applications as appropriate; integrate and transform data from multiple disparate sources; develop end-user reports and export data for State, federal and other reporting requirements.
@@ -67,13 +67,13 @@ Ching is a great asset to our district and especially to our department. His kno
 
 ***
 
-Synesis, Inc, Salida, CA, May 2015 – April 2016
-	Sr. Developer
+### **Synesis, Inc, Salida, CA, May 2015 – April 2016**
+**Position: Sr. Developer**
 
-Primary Job Description:
+**_Primary Job Description:_**
 	Technical lead for the planning, coordination, testing, implementing, integrating and documenting ETL processes to consolidate agencies criminal data to share across multiple law enforcement agencies.
 
-_Responsibilities:_
+**_Responsibilities:_**
 * Setup technical meeting with client to gather technical documentation and align on project plan.
 * Evaluate and assess client’s data and provide estimates.
 * Develop project plan and align on milestones and dates.
@@ -87,13 +87,13 @@ _Responsibilities:_
 ***
 
 
-E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015
-Sr. Programmer Analyst – (Started as Mid-Level Programmer promoted to SR)
+### **E & J Gallo Winery, Modesto, CA, Jan 2012 – April 2015**
+**Position: Sr. Programmer Analyst – (Started as Mid-Level Programmer promoted to SR)**
 
-_Primary Job Description:_
+**_Primary Job Description:_**
 Responsible for the coordination of software development activities including the planning, designing, coding, mentoring, testing, implementing, integrating, deploying, and supporting of software development projects.
 
-_Responsibilities:_
+**_Responsibilities:_**
 * Collaborate with business to gather requirements 
 * Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
 * Coordinate software development activities including the assignment of programmers to project related tasks.
@@ -118,14 +118,14 @@ _**Evaluation Excerpt**_
 ***
 
 
-Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011
-Programmer / Analyst – (Started at Step 1 and left at Max Step of 5)
+### **Modesto City Schools, Modesto, CA, Jan 2008 – Dec 2011**
+**Position: Programmer / Analyst – (Started at Step 1 and left at Max Step of 5)**
 	
-_Primary Job Description:_
+**_Primary Job Description:_**
 Responsible for the coordination of software development activities including the design, coding, testing, implementation, integration and support of software development projects.
 Responsible for the provisioning of all District web and intranet sites.
 
-_Responsibilities:_
+**_Responsibilities:_**
 * Code and test software applications and components based on provided specifications and in accordance with department standards. 
 * Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
 * Work in conjunction with other team members to deliver end-user applications. 
@@ -142,7 +142,7 @@ _Responsibilities:_
 * Provide training for user to maintain SharePoint sites.
 * Re-design the Student Discipline System from an Access Database to an ASP.NET application with MS SQL.
 
-Evaluation Excerpt
+**_Evaluation Excerpt_**
 “Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him.” – Sally Chapman – Supervisor, Information Systems
 
 “Ching is a very dedicated and extremely productive worker.  When faced with a high priority task and a short deadline, I always knew I could count on Ching to get it done.
@@ -152,13 +152,13 @@ One reason that I came to trust Ching with critical assignments is that I knew t
 
 ***
 
-Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
-Application Programmer Analyst
+### **Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008**
+**Application Programmer Analyst**
 	
-Primary Job Description: 
+**_Primary Job Description:_**
 Responsible for the coordination of all software development activities including the design, coding, testing, implementation, integration and support of all software development projects.
 
-Responsibilities:
+**_Responsibilities:_**
 * Organize and develop web application processes to improve current systems and develop new systems based on the need of the company.
 * Provide technical documentation for applications.
 * Provide a Project Plan document using Microsoft Project to identify milestones. 

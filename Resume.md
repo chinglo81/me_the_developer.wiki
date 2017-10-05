@@ -14,21 +14,21 @@ San Jose State University: B.S., Management Information Systems, 12/2005
 ________________________________________
 AREA OF EXPERTISE:
 
-●	Application Development Using ASP.NET C#
-●	JavaScript, Ajax, Angular JS
-●	HTML, CSS, Bootstrap, XML, and XSTL
-●	Database Management (Oracle and MS SQL)
-o	PL/SQL
-o	Views
-o	Stored Procedure
-o	Functions
-o	Triggers
-o	Indexes 
-●	Microsoft SharePoint
-●	Training / Mentoring
-●	SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
-●	SSIS Packages 
-●	UC4 Automated Jobs
+* Application Development Using ASP.NET C#
+* JavaScript, Ajax, Angular JS
+* HTML, CSS, Bootstrap, XML, and XSTL
+* Database Management (Oracle and MS SQL)
+* PL/SQL
+* Views
+* Stored Procedure
+* Functions
+* Triggers
+* Indexes 
+* Microsoft SharePoint
+* Training / Mentoring
+* SQL Reporting Services / Crystal Reporting / WebFocus Business Intelligence Reporting Tools
+* SSIS Packages 
+* UC4 Automated Jobs
 ________________________________________
 PROFESSIONAL EXPERIENCE:
 
@@ -40,20 +40,20 @@ Program, code, test and maintain assigned computer systems and software applicat
 
 
 Responsibilities:
-•	Maintain, manage and oversee mission critical applications to ensure maximum availability and minimize downtime of computer systems and programs.
-•	Analyze requirements; develop design specifications, code and test software applications and components in accordance with department standards.
-•	Gather, transform and export data form State, Federal and other reporting requirements; maintain, enhance and provide support for growing library of multiple reports; communicate with data owners and data stewards to ensure data quality.
-•	Maintain source code integrity and security by utilizing sources control software and following established data handling protocols.
-•	Program, code, test and maintain assigned computer systems and programs; troubleshoot, identify, evaluate and resolve system and program problems and malfunctions as assigned in call logging and defect tracking systems.
-•	Implement unit-testing and debug software applications using industry best practices; run test data in assigned computer systems; detect and resolve programming errors and miscalculations.
-•	Analyze and refactor code based to improve software functionality and to reduce the technical liability of deprecated code.
-•	Review, analyze and modify existing systems and programs as necessary; prioritize and respond to requests concerning existing computer systems and programs; compile and edit programs and make necessary adjustments.
-•	Troubleshoot and resolve issues as assigned in call logging and defect tracking systems.
-•	Design, develop and implement new system applications as appropriate; consult with users to provide technical support and to determine systems and program requirements and objectives.
-•	Assist users with operating computer systems and related applications; provide training to District personnel in proper use of computer systems and programs; respond to inquiries and provide technical information and consultation.
-•	Provide telephone and email support to end-users for problems that cannot be resolved by the application support staff.
-•	Communicate with personnel and outside agencies to exchange information, coordinate activities and resolve issues or concerns; collaborate with other Information Technology team members in the development of test plans and to deliver end-user applications.
-•	Prepare and maintain a variety of records and reports related to assigned activities including documentation for software applications to aid in maintenance and code reuse.
+* Maintain, manage and oversee mission critical applications to ensure maximum availability and minimize downtime of computer systems and programs.
+* Analyze requirements; develop design specifications, code and test software applications and components in accordance with department standards.
+* Gather, transform and export data form State, Federal and other reporting requirements; maintain, enhance and provide support for growing library of multiple reports; communicate with data owners and data stewards to ensure data quality.
+* Maintain source code integrity and security by utilizing sources control software and following established data handling protocols.
+* Program, code, test and maintain assigned computer systems and programs; troubleshoot, identify, evaluate and resolve system and program problems and malfunctions as assigned in call logging and defect tracking systems.
+* Implement unit-testing and debug software applications using industry best practices; run test data in assigned computer systems; detect and resolve programming errors and miscalculations.
+* Analyze and refactor code based to improve software functionality and to reduce the technical liability of deprecated code.
+* Review, analyze and modify existing systems and programs as necessary; prioritize and respond to requests concerning existing computer systems and programs; compile and edit programs and make necessary adjustments.
+* Troubleshoot and resolve issues as assigned in call logging and defect tracking systems.
+* Design, develop and implement new system applications as appropriate; consult with users to provide technical support and to determine systems and program requirements and objectives.
+* Assist users with operating computer systems and related applications; provide training to District personnel in proper use of computer systems and programs; respond to inquiries and provide technical information and consultation.
+* Provide telephone and email support to end-users for problems that cannot be resolved by the application support staff.
+* Communicate with personnel and outside agencies to exchange information, coordinate activities and resolve issues or concerns; collaborate with other Information Technology team members in the development of test plans and to deliver end-user applications.
+* Prepare and maintain a variety of records and reports related to assigned activities including documentation for software applications to aid in maintenance and code reuse.
 
 Evaluation Excerpt
 “Ching has great level of knowledge in .Net environment and about our existing processes. He is keen to share his knowledge with other staff members and has no hesitation to go the extra mile to help others when they have problems.
@@ -73,14 +73,14 @@ Primary Job Description:
 	Technical lead for the planning, coordination, testing, implementing, integrating and documenting ETL processes to consolidate agencies criminal data to share across multiple law enforcement agencies.
 
 Responsibilities:
-●	Setup technical meeting with client to gather technical documentation and align on project plan.
-●	Evaluate and assess client’s data and provide estimates.
-●	Develop project plan and align on milestones and dates.
-●	Configure application settings for home built ETL processes
-●	Develop testing scripts to improve validation process.
-●	Research and recommend ETL tools that will improve process.
-●	Provide issue/resolution documentation to track progress and give weekly updates.
-●	Develop customize views for client’s data with little or no help from client’s data expertise. I had to rely on my own database knowledge, analyzing existing data structure and data and determine how all the data are related.
+* Setup technical meeting with client to gather technical documentation and align on project plan.
+* Evaluate and assess client’s data and provide estimates.
+* Develop project plan and align on milestones and dates.
+* Configure application settings for home built ETL processes
+* Develop testing scripts to improve validation process.
+* Research and recommend ETL tools that will improve process.
+* Provide issue/resolution documentation to track progress and give weekly updates.
+* Develop customize views for client’s data with little or no help from client’s data expertise. I had to rely on my own database knowledge, analyzing existing data structure and data and determine how all the data are related.
 
 ________________________________________
 
@@ -94,22 +94,22 @@ Primary Job Description:
 Responsible for the coordination of software development activities including the planning, designing, coding, mentoring, testing, implementing, integrating, deploying, and supporting of software development projects.
 
 Responsibilities:
-●	Collaborate with business to gather requirements 
-●	Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
-●	Coordinate software development activities including the assignment of programmers to project related tasks.
-●	Administer all aspects of application databases including design, security, data integrity, integration, migration, optimization, and test data population.
-●	Develop and coordinate support plans for application users.
-●	Integration between in-house applications and third-party systems.
-●	Provide design specifications for the development of software applications, processes and reports.
-●	Develop application test plans and coordinate application testing.
-●	Research, recommend, and implement new development, database, testing, and project management solutions to improve the overall software development process.
-●	Mentor team member on application development and business processes.
-●	Develop automated processes using UC4 to populate data to third party applications.
-●	Collaborate with other departments to ensure application is built according to company standards and best practices.
-●	Coordinate application maintenance and upgrade for third party application and determine impact analysis for downstream systems.
-●	Develop prototype application for business acceptance.
-●	Conduct code review with other developers to ensure best practices and standard coding.
-●	Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide resolution alternatives.
+* Collaborate with business to gather requirements 
+* Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
+* Coordinate software development activities including the assignment of programmers to project related tasks.
+* Administer all aspects of application databases including design, security, data integrity, integration, migration, optimization, and test data population.
+* Develop and coordinate support plans for application users.
+* Integration between in-house applications and third-party systems.
+* Provide design specifications for the development of software applications, processes and reports.
+* Develop application test plans and coordinate application testing.
+* Research, recommend, and implement new development, database, testing, and project management solutions to improve the overall software development process.
+* Mentor team member on application development and business processes.
+* Develop automated processes using UC4 to populate data to third party applications.
+* Collaborate with other departments to ensure application is built according to company standards and best practices.
+* Coordinate application maintenance and upgrade for third party application and determine impact analysis for downstream systems.
+* Develop prototype application for business acceptance.
+* Conduct code review with other developers to ensure best practices and standard coding.
+* Conduct thorough problem analysis in regard to technical system and application programs and documents findings and provide resolution alternatives.
 
 Evaluation Excerpt
 “Ching has done a great job of jumping into the mix anywhere that help is needed. He has worked to build and support a variety of customer needs. From learning about UC4 and scheduling jobs, to interface work, becoming more familiar with Growers and GradeStar, and coding a signification amount of GMS. His work throughout the roll-out of new functionality, to general support of harvest has been outstanding. Ching is quick to partner with anyone, and gives it his all to meet the desired and overall goals. “– Debra A Storm – SR Manager, Applications Programming
@@ -123,21 +123,21 @@ Responsible for the coordination of software development activities including th
 Responsible for the provisioning of all District web and intranet sites.
 
 Responsibilities:
-●	Code and test software applications and components based on provided specifications and in accordance with department standards. 
-●	Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
-●	Work in conjunction with other team members to deliver end-user applications. 
-●	Provide unit-testing and debugging of software applications. 
-●	Provide documentation for software applications. 
-●	Troubleshoot and resolve issues as assigned in call logging and defect tracking systems. 
-●	Analyze and suggest improvements in the overall software development process. 
-●	Contribute to documentation to aid in maintenance and code reuse. 
-●	Collaborate with Application Specialists and Software Development Manager in the development of test plans and end-user documentation. 
-●	Provide telephone and email support to end-users for problems that cannot be resolved by the application support staff. 
-●	Generate and maintain software design specifications. 
-●	Effectively communicate and maintain cooperative relationships with those contacted during the course of work. 
-●	Responsible for the provisioning of District web and intranet sites.
-●	Provide training for user to maintain SharePoint sites.
-●	Re-design the Student Discipline System from an Access Database to an ASP.NET application with MS SQL.
+* Code and test software applications and components based on provided specifications and in accordance with department standards. 
+* Evaluate, assess, and prioritize project requests in terms of feasibility, overall benefit, and development and support requirements.
+* Work in conjunction with other team members to deliver end-user applications. 
+* Provide unit-testing and debugging of software applications. 
+* Provide documentation for software applications. 
+* Troubleshoot and resolve issues as assigned in call logging and defect tracking systems. 
+* Analyze and suggest improvements in the overall software development process. 
+* Contribute to documentation to aid in maintenance and code reuse. 
+* Collaborate with Application Specialists and Software Development Manager in the development of test plans and end-user documentation. 
+* Provide telephone and email support to end-users for problems that cannot be resolved by the application support staff. 
+* Generate and maintain software design specifications. 
+* Effectively communicate and maintain cooperative relationships with those contacted during the course of work. 
+* Responsible for the provisioning of District web and intranet sites.
+* Provide training for user to maintain SharePoint sites.
+* Re-design the Student Discipline System from an Access Database to an ASP.NET application with MS SQL.
 
 Evaluation Excerpt
 “Ching has a great attitude and sense of humor. He is a very pleasant person and gets along well with his peers and end users. I feel fortunate to have Ching on my programming team and do not wish to lose him.” – Sally Chapman – Supervisor, Information Systems
@@ -153,8 +153,8 @@ Primary Job Description:
 Responsible for the coordination of all software development activities including the design, coding, testing, implementation, integration and support of all software development projects.
 
 Responsibilities:
-●	Organize and develop web application processes to improve current systems and develop new systems based on the need of the company.
-●	Provide technical documentation for applications.
-●	Provide a Project Plan document using Microsoft Project to identify milestones. 
-●	Execute deliverables accordingly to deadline. 
-●	Build dynamic ASP.NET web application using C#, JavaScript, HTML, XML, CSS, and ADO.NET to access SQL 2005 Database.
+* Organize and develop web application processes to improve current systems and develop new systems based on the need of the company.
+* Provide technical documentation for applications.
+* Provide a Project Plan document using Microsoft Project to identify milestones. 
+* Execute deliverables accordingly to deadline. 
+* Build dynamic ASP.NET web application using C#, JavaScript, HTML, XML, CSS, and ADO.NET to access SQL 2005 Database.

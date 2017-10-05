@@ -6,12 +6,18 @@ Lo.ching@yahoo.com
 
 SUMMARY OF QUALIFICATION: 
 
+***
+
 Ching is a talented and highly motivated software developer with over 11 years of experience developing and maintaining a wide variety of systems for a large international corporation and public domain. He has a proven track record to tackle challenging projects and provide effective solutions. His specialties are working with business experts, crafting and implementing development processes, designing technical and non-technical solutions to meet the needs of the business, and leading teams to deliver software. He has an authentic passion for software development and a strong team mentality. He enjoys mentoring and wants to see his teammate succeed. He continues to learn different programming technologies and is always looking for ways to learn new ideas to improve.
-________________________________________
+
+***
+
 EDUCATION:
 
 San Jose State University: B.S., Management Information Systems, 12/2005 
-________________________________________
+
+***
+
 AREA OF EXPERTISE:
 
 * Application Development Using ASP.NET C#
@@ -145,7 +151,10 @@ Evaluation Excerpt
 “Ching is a very dedicated and extremely productive worker.  When faced with a high priority task and a short deadline, I always knew I could count on Ching to get it done.
 
 One reason that I came to trust Ching with critical assignments is that I knew that if he had any question or uncertainty about what needed to be done, he would ask.  So much productivity and customer goodwill is lost when a programmer just steamrolls ahead with a project making assumptions and ignoring the red flags that are a natural part of the software development process.  A programmer needs to continuously seek clarification from key players involved in the project and this is something that Ching has always done naturally.” – Rex Nixon – Software Development Manager
-________________________________________
+
+
+***
+
 Allied-Barton Security Services, Foster City, CA, Sept 2003 – Jan 2008
 Application Programmer Analyst
 	
